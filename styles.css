@@ -10,6 +10,12 @@
 
 /** Grouped Styles **/
 
+header,
+main,
+footer {
+  width: min(100% - 8rem, 1440px);
+}
+
 body,
 input::-webkit-input-placeholder,
 .nav-link,
