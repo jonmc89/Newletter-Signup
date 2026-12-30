@@ -18,7 +18,8 @@ footer {
 }
 
 body,
-input::-webkit-input-placeholder,
+input,
+input::placeholder,
 .nav-link,
 .terms-link,
 .fa-brands {
@@ -51,15 +52,14 @@ input::-webkit-input-placeholder,
   font-size: 1.7156rem;
 }
 
-.page-title-text {
-  h1 {
-    font-size: 4rem;
-    letter-spacing: -4px;
-  }
-  p {
-    opacity: 0.8;
-    font-family: 'Roboto', sans-serif;
-  }
+.page-title-text h1 {
+  font-size: 4rem;
+  letter-spacing: -4px;
+}
+
+.page-title-text p {
+  opacity: 0.8;
+  font-family: 'Roboto', sans-serif;
 }
 
 .terms {
@@ -144,14 +144,13 @@ header {
   align-items: center;
   gap: 1.5rem;
   width: 28.75rem;
-  color: var(--white);
   text-align: center;
+}
 
-  h2 {
-    font-weight: 600;
-    font-size: 1.125rem;
-    letter-spacing: 0.125rem;
-  }
+.form-content h2 {
+  font-weight: 600;
+  font-size: 1.125rem;
+  letter-spacing: 0.125rem;
 }
 
 form {
@@ -159,44 +158,41 @@ form {
   flex-direction: column;
   align-items: center;
   width: 100%;
+}
 
-  input {
-    border: none;
-    border-bottom: 0.5px solid rgba(255, 255, 255, 0.2);
-    background-color: rgba(255, 255, 255, 0.15);
-    padding: 1.5rem;
-  }
+form input {
+  border: none;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 1.5rem;
+  width: 100%;
+}
 
-  input,
-  button {
-    width: 100%;
-  }
+form button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  transition: filter 0.4s ease-in-out;
+  cursor: pointer;
+  border: none;
+  background-color: orangered;
+  padding: 1rem;
+  width: 100%;
+  color: #fff;
+}
 
-  button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 0.5rem;
-    transition: filter 0.4s ease-in-out;
-    cursor: pointer;
-    border: none;
-    background-color: orangered;
-    padding: 1rem;
-    color: #fff;
-  }
-
-  button:hover {
-    filter: brightness(120%);
-  }
+form button:hover {
+  filter: brightness(120%);
 }
 
 footer {
   display: flex;
   justify-content: space-between;
   padding: 2rem;
+}
 
-  nav {
-    display: flex;
-    gap: 2.5rem;
-  }
+footer nav {
+  display: flex;
+  gap: 2.5rem;
 }
