@@ -8,12 +8,34 @@
 
 /* Main Styles */
 
+/** Grouped Styles **/
+
+body,
+input::-webkit-input-placeholder,
+.nav-link,
+.terms-link,
+.fa-brands {
+  color: #fff;
+}
+
+.fa-brands,
+.nav-link,
+.terms-link {
+  transition: color 0.4s ease-in-out;
+  text-decoration: none;
+}
+
+.fa-brands:hover,
+.nav-link:hover,
+.terms-link:hover {
+  color: orangered;
+}
+
 /* Typography */
 
 .logo-text,
 .form-title,
 .main-page-title {
-  color: #fff;
   font-family: 'Poppins', sans-serif;
 }
 
@@ -23,8 +45,6 @@
 }
 
 .page-title-text {
-  color: #fff;
-
   h1 {
     font-size: 4rem;
     letter-spacing: -4px;
@@ -38,39 +58,15 @@
 .terms {
   color: grey;
   font-family: 'Roboto', sans-serif;
-
-  a {
-    transition: color 0.4s ease-in-out;
-    color: #fff;
-    text-decoration: none;
-  }
-
-  a:hover {
-    color: orangered;
-  }
-}
-
-input {
-  color: #fff;
-}
-
-input::-webkit-input-placeholder {
-  color: #fff;
 }
 
 .copyright {
+  opacity: 0.8;
   font-family: 'Roboto', sans-serif;
 }
 
 .nav-link {
-  transition: color 0.4s ease-in-out;
-  color: #fff;
   font-family: 'Roboto', sans-serif;
-  text-decoration: none;
-}
-
-.nav-link:hover {
-  color: orangered;
 }
 
 .socials {
@@ -139,7 +135,7 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
   width: 28.75rem;
   color: var(--white);
   text-align: center;
@@ -196,17 +192,4 @@ footer {
     display: flex;
     gap: 2.5rem;
   }
-}
-
-.copyright {
-  color: #fff;
-}
-
-.fa-brands {
-  transition: color 0.4s ease-in-out;
-  color: #fff;
-}
-
-.fa-brands:hover {
-  color: orangered;
 }
